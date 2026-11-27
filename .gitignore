@@ -1,0 +1,33 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Secrets and local state
+.env
+*.token
+bridge_token
+
+# Packet Tracer files are binary; regenerate them with the lab prompts
+*.pkt
+*.pka
+*.pkz
+*.pcap
+*.pts
+
+# Logs
+*.log

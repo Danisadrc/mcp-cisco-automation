@@ -1,0 +1,20 @@
+MCP Cisco Automation
+Copyright (c) 2026 Danis Audric
+
+This project is a lab pack built on top of the open-source project:
+
+  MCP-Packet-Tracer
+  https://github.com/Mats2208/MCP-Packet-Tracer
+  Copyright (c) 2026 Mateo
+  MIT License
+
+The MCP server is installed as a dependency (PyPI package: packet-tracer-mcp).
+This repository does not redistribute the original server source code or the
+original Packet Tracer extension. The original license and copyright notice
+must be kept with any copy or substantial portion of that software.
+
+Trademarks
+----------
+Cisco, Cisco Packet Tracer, and related marks are trademarks of Cisco Systems,
+Inc. or its affiliates. This project is not affiliated with, sponsored by, or
+endorsed by Cisco.
